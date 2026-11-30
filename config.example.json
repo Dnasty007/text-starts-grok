@@ -1,0 +1,8 @@
+{
+  "phone_wifi": "",
+  "contacts": [],
+  "trigger": "build",
+  "project_dir": "",
+  "grok_command": "grok",
+  "poll_seconds": 20
+}
